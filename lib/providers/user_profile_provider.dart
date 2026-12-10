@@ -33,16 +33,19 @@ class UserProfileState {
       'Builder';
   String get username => profile?['username'] as String? ?? '';
   String? get avatarUrl => profile?['avatar_url'] as String?;
-  // experience_level is stored as text (for example 'Master'), so only
-  // use it as a number when it is one.
-  int get level {
-    final value = profile?['experience_level'];
-    return value is int ? value : 1;
-  }
   int get xp => profile?['xp'] as int? ?? 0;
   int get xpToNextLevel => profile?['xp_to_next_level'] as int? ?? 1000;
+  // experience_level is stored as text (for example 'Master'), so the
+  // numeric level comes from total XP unless the profile stores a number.
+  int get level {
+    final value = profile?['experience_level'];
+    if (value is int) return value;
+    return xpToNextLevel > 0 ? xp ~/ xpToNextLevel + 1 : 1;
+  }
+  // XP earned within the current level.
+  int get xpInLevel => xpToNextLevel > 0 ? xp % xpToNextLevel : xp;
   double get xpProgress =>
-      xpToNextLevel > 0 ? (xp / xpToNextLevel).clamp(0.0, 1.0) : 0.0;
+      xpToNextLevel > 0 ? (xpInLevel / xpToNextLevel).clamp(0.0, 1.0) : 0.0;
   int get gems => profile?['gems'] as int? ?? 0;
   int get followers => profile?['followers_count'] as int? ?? 0;
   int get following => profile?['following_count'] as int? ?? 0;

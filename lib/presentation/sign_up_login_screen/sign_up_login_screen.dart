@@ -775,8 +775,8 @@ class _SignUpLoginScreenState extends ConsumerState<SignUpLoginScreen>
         labelText: label,
         prefixIcon: Padding(
           padding: const EdgeInsets.only(left: 4),
-          child: CustomIconWidget(
-            iconName: icon.codePoint.toRadixString(16),
+          child: Icon(
+            icon,
             color: isDark
                 ? Colors.white.withAlpha(102)
                 : const Color(0xFF4A4870).withAlpha(128),

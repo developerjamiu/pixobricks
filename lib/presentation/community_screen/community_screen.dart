@@ -224,6 +224,8 @@ class _CommunityScreenState extends State<CommunityScreen>
                 borderRadius: BorderRadius.circular(12),
               ),
               indicatorSize: TabBarIndicatorSize.tab,
+              // Narrow phones can't fit the default padding plus icon and label.
+              labelPadding: const EdgeInsets.symmetric(horizontal: 4),
               indicatorPadding: const EdgeInsets.all(4),
               dividerColor: Colors.transparent,
               labelStyle: GoogleFonts.plusJakartaSans(
@@ -246,7 +248,13 @@ class _CommunityScreenState extends State<CommunityScreen>
                         children: [
                           Icon(t.icon, size: 14),
                           const SizedBox(width: 4),
-                          Text(t.label),
+                          Flexible(
+                            child: Text(
+                              t.label,
+                              maxLines: 1,
+                              overflow: TextOverflow.ellipsis,
+                            ),
+                          ),
                         ],
                       ),
                     ),

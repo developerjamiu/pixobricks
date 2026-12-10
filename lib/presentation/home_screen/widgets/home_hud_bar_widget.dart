@@ -120,7 +120,7 @@ class HomeHudBarWidget extends ConsumerWidget {
 
   Widget _buildXpSection(bool isDark, UserProfileState profile) {
     final level = profile.level;
-    final xp = profile.xp;
+    final xp = profile.xpInLevel;
     final xpToNext = profile.xpToNextLevel;
     final progress = profile.xpProgress;
 

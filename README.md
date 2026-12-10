@@ -9,6 +9,9 @@ Changes from the original:
 - The login screen's demo credentials match a user the database migrations create: `brickwizard@buildverse.app` with `password123`.
 - `supabase/setup.sql` holds the three migrations in one file, to paste into the Supabase SQL Editor.
 - The home screen reads the profile's experience level safely. Before, the text value broke the home screen's layout in debug runs, so the bottom tabs stopped responding.
+- The home header shows the level and XP worked out from total XP, so it reads "Level 28, 800 / 1000 XP" instead of "27800 / 1000 XP".
+- The sign-in fields show their email and lock icons instead of question marks.
+- The Community tabs fit narrow phones without overflow warnings.
 
 The home screen's stat cards still show "bottom overflowed" warnings in debug runs, such as the App Studio preview. They're left in on purpose, so the walkthrough can show an AI agent fixing them.
 
