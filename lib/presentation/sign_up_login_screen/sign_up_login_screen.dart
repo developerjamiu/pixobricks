@@ -232,11 +232,11 @@ class _SignUpLoginScreenState extends ConsumerState<SignUpLoginScreen>
   }
 
   void _fillDemo() {
-    _emailController.text = 'builder@buildverse.app';
-    _passwordController.text = 'BrickMaster2026!';
+    _emailController.text = 'brickwizard@buildverse.app';
+    _passwordController.text = 'password123';
     if (!_isLogin) {
       _nameController.text = 'Alex Builder';
-      _confirmController.text = 'BrickMaster2026!';
+      _confirmController.text = 'password123';
     }
     setState(() {});
   }
@@ -946,9 +946,9 @@ class _SignUpLoginScreenState extends ConsumerState<SignUpLoginScreen>
                 ],
               ),
               const SizedBox(height: 10),
-              _demoRow('Email', 'builder@buildverse.app', isDark),
+              _demoRow('Email', 'brickwizard@buildverse.app', isDark),
               const SizedBox(height: 4),
-              _demoRow('Password', 'BrickMaster2026!', isDark),
+              _demoRow('Password', 'password123', isDark),
             ],
           ),
         ),

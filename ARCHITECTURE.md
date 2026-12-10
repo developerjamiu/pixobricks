@@ -20,7 +20,7 @@ BuildVerse uses **Supabase** as its complete backend platform, providing:
 | Table | Description | RLS |
 |---|---|---|
 | `user_profiles` | Extended user data, XP, streaks, stats | ✅ Owner + public read |
-| `inventory_items` | LEGO brick inventory per user | ✅ Owner only |
+| `inventory_items` | Brick inventory per user | ✅ Owner only |
 | `ai_builds` | AI-generated build plans | ✅ Owner only |
 | `posts` | Community posts (project/image/video/instructions) | ✅ Public read, owner write |
 | `post_likes` | Post like junction | ✅ Public read, owner write |

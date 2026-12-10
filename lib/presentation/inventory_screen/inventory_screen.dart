@@ -28,9 +28,9 @@ class _InventoryScreenState extends State<InventoryScreen>
     'All',
     'Plates',
     'Bricks',
-    'Technic',
+    'Mechanical',
     'Special',
-    'Minifigs',
+    'Figures',
   ];
 
   List<Map<String, dynamic>> _brickMaps = [];
@@ -67,7 +67,20 @@ class _InventoryScreenState extends State<InventoryScreen>
       final items = await SupabaseService.instance.fetchInventoryItems();
       if (mounted) {
         setState(() {
-          _brickMaps = items;
+          // The grid reads camelCase keys, but Supabase returns snake_case
+          // columns, so add the keys the grid expects.
+          _brickMaps = items
+              .map(
+                (item) => {
+                  ...item,
+                  'status': item['brick_status'] ?? 'active',
+                  'isFavorite': item['is_favorite'] ?? false,
+                  'imageUrl': item['image_url'] ?? '',
+                  'semanticLabel': item['semantic_label'] ?? '',
+                  'pieceId': item['piece_id'] ?? '',
+                },
+              )
+              .toList();
           _isLoading = false;
         });
       }

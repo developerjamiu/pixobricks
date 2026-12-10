@@ -37,8 +37,8 @@ class _UploadCreationScreenState extends State<UploadCreationScreen> {
       'type': 'Project',
       'icon': Icons.view_in_ar_rounded,
       'color': 0xFF6C63FF,
-      'description': 'Share your complete LEGO build with parts list',
-      'hint': 'e.g. Millennium Falcon — 7,541 pieces',
+      'description': 'Share your complete brick build with parts list',
+      'hint': 'e.g. Star Cruiser — 7,541 pieces',
     },
     {
       'type': 'Image',
@@ -344,7 +344,7 @@ class _UploadCreationScreenState extends State<UploadCreationScreen> {
                         const SizedBox(height: 8),
                         _buildTextField(
                           controller: _tagsController,
-                          hint: 'e.g. Star Wars, Advanced, Lighting',
+                          hint: 'e.g. Space, Advanced, Lighting',
                           isDark: isDark,
                           maxLines: 1,
                         ),

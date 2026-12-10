@@ -1,3 +1,18 @@
+# Pixobricks (Serverpod sample copy)
+
+This is a copy of [Pixobricks](https://github.com/fandf0098-a11y/Pixobricks) by fandf0098-a11y, a Flutter app generated with Rocket.new, used under its MIT License (see `LICENSE`). Serverpod uses it as the sample app for its guide to moving Rocket apps to Serverpod App Studio.
+
+Changes from the original:
+
+- Sample data and labels use neutral names instead of real toy brands and film franchises.
+- The Inventory tab reads the database's column names, so it no longer crashes.
+- The login screen's demo credentials match a user the database migrations create: `brickwizard@buildverse.app` with `password123`.
+- `supabase/setup.sql` holds the three migrations in one file, to paste into the Supabase SQL Editor.
+
+The home screen's crash after login is left in on purpose, so the walkthrough can show an AI agent fixing it. It shows in debug runs, such as the App Studio preview.
+
+---
+
 # Flutter
 
 A modern Flutter-based mobile application utilizing the latest mobile development technologies and tools for building responsive cross-platform applications.

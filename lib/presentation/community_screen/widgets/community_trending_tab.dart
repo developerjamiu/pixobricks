@@ -16,7 +16,7 @@ class _CommunityTrendingTabState extends State<CommunityTrendingTab> {
   bool _isLoading = false;
 
   static const List<Map<String, dynamic>> _trendingTags = [
-    {'tag': 'StarWars', 'posts': 4821, 'color': 0xFF6C63FF},
+    {'tag': 'SpaceBuilds', 'posts': 4821, 'color': 0xFF6C63FF},
     {'tag': 'Architecture', 'posts': 3210, 'color': 0xFF00D4FF},
     {'tag': 'SpeedBuild', 'posts': 2890, 'color': 0xFFFF6B9D},
     {'tag': 'Tutorial', 'posts': 2450, 'color': 0xFF2ECC71},

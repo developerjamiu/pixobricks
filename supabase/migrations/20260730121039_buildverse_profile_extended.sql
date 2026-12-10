@@ -171,7 +171,7 @@ BEGIN
         IF existing_user_id IS NOT NULL THEN
             -- Update extended profile fields for first user
             UPDATE public.user_profiles SET
-                bio = 'Master builder with 10+ years of LEGO experience. Specialising in Technic and Star Wars sets.',
+                bio = 'Master builder with 10+ years of brick-building experience. Specialising in mechanical and space sets.',
                 location = 'Copenhagen, Denmark',
                 experience_level = 'Master',
                 building_streak = 21,
@@ -180,7 +180,7 @@ BEGIN
                 pieces_scanned = 12480,
                 projects_count = 112,
                 collections_count = 8,
-                favourite_themes = ARRAY['Star Wars', 'Technic', 'City', 'Architecture'],
+                favourite_themes = ARRAY['Space', 'Mechanical', 'City', 'Architecture'],
                 following_count = 34,
                 followers_count = 1240,
                 total_likes_received = 28470,
@@ -204,15 +204,15 @@ BEGIN
             -- Collections for first user
             INSERT INTO public.collections (user_id, title, description, cover_image_url, cover_image_label, theme, piece_count, is_public)
             VALUES
-                (existing_user_id, 'Star Wars Fleet', 'My complete Star Wars collection from 2015-2024', 'https://images.unsplash.com/photo-1611068475024-c96a5ccadf2d?w=400', 'LEGO Star Wars Millennium Falcon model with detailed cockpit and landing gear', 'Star Wars', 3240, true),
-                (existing_user_id, 'Technic Machines', 'Complex Technic builds with working mechanisms', 'https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?w=400', 'Complex mechanical LEGO Technic vehicle with gears and motors visible', 'Technic', 1870, true),
-                (existing_user_id, 'City Skyline', 'Modular city buildings and infrastructure', 'https://images.pixabay.com/photo/2016/11/29/05/45/astronomy-1867616_1280.jpg?w=400', 'LEGO city skyline with tall buildings and street layout from above', 'City', 2100, true)
+                (existing_user_id, 'Space Fleet', 'My complete space collection from 2015-2024', 'https://images.unsplash.com/photo-1611068475024-c96a5ccadf2d?w=400', 'Star Cruiser model with detailed cockpit and landing gear', 'Space', 3240, true),
+                (existing_user_id, 'Mechanical Machines', 'Complex Mechanical builds with working mechanisms', 'https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?w=400', 'Complex mechanical Mechanical vehicle with gears and motors visible', 'Mechanical', 1870, true),
+                (existing_user_id, 'City Skyline', 'Modular city buildings and infrastructure', 'https://images.pixabay.com/photo/2016/11/29/05/45/astronomy-1867616_1280.jpg?w=400', 'city skyline with tall buildings and street layout from above', 'City', 2100, true)
             ON CONFLICT (id) DO NOTHING;
         END IF;
 
         IF second_user_id IS NOT NULL THEN
             UPDATE public.user_profiles SET
-                bio = 'Rising star in the LEGO community. Love neon and cyberpunk aesthetics.',
+                bio = 'Rising star in the brick-building community. Love neon and cyberpunk aesthetics.',
                 experience_level = 'Advanced',
                 building_streak = 8,
                 longest_streak = 15,
@@ -220,7 +220,7 @@ BEGIN
                 pieces_scanned = 4200,
                 projects_count = 47,
                 collections_count = 3,
-                favourite_themes = ARRAY['Ninjago', 'City', 'Creator'],
+                favourite_themes = ARRAY['Fantasy', 'City', 'Creator'],
                 following_count = 89,
                 followers_count = 430,
                 total_likes_received = 12030,

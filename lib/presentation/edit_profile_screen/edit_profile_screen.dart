@@ -35,14 +35,14 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
   ];
 
   static const _allThemes = [
-    'Star Wars',
-    'Technic',
+    'Space',
+    'Mechanical',
     'City',
     'Architecture',
     'Creator',
-    'Ninjago',
-    'Harry Potter',
-    'Marvel',
+    'Fantasy',
+    'Castles',
+    'Superheroes',
     'DC',
     'Speed Champions',
     'Ideas',

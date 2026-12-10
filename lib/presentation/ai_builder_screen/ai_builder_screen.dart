@@ -49,7 +49,7 @@ class _AiBuilderScreenState extends State<AiBuilderScreen>
       color: Color(0xFF6C63FF),
     ),
     _BuildStyle(
-      label: 'Technic',
+      label: 'Mechanical',
       icon: Icons.settings_rounded,
       color: Color(0xFF00D4FF),
     ),
