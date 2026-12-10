@@ -8,8 +8,9 @@ Changes from the original:
 - The Inventory tab reads the database's column names, so it no longer crashes.
 - The login screen's demo credentials match a user the database migrations create: `brickwizard@buildverse.app` with `password123`.
 - `supabase/setup.sql` holds the three migrations in one file, to paste into the Supabase SQL Editor.
+- The home screen reads the profile's experience level safely. Before, the text value broke the home screen's layout in debug runs, so the bottom tabs stopped responding.
 
-The home screen's crash after login is left in on purpose, so the walkthrough can show an AI agent fixing it. It shows in debug runs, such as the App Studio preview.
+The home screen's stat cards still show "bottom overflowed" warnings in debug runs, such as the App Studio preview. They're left in on purpose, so the walkthrough can show an AI agent fixing them.
 
 ---
 

@@ -33,7 +33,12 @@ class UserProfileState {
       'Builder';
   String get username => profile?['username'] as String? ?? '';
   String? get avatarUrl => profile?['avatar_url'] as String?;
-  int get level => profile?['experience_level'] as int? ?? 1;
+  // experience_level is stored as text (for example 'Master'), so only
+  // use it as a number when it is one.
+  int get level {
+    final value = profile?['experience_level'];
+    return value is int ? value : 1;
+  }
   int get xp => profile?['xp'] as int? ?? 0;
   int get xpToNextLevel => profile?['xp_to_next_level'] as int? ?? 1000;
   double get xpProgress =>
